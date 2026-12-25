@@ -11,7 +11,7 @@ Dự án bài tập lớn môn **Phát triển giao diện ứng dụng**.
 - **Tài khoản User**: Khách có thể tự đăng ký tài khoản mới trực tiếp trên web.
 
 ## 🛠 Tech Stack (Công nghệ sử dụng)
-- **Framework**: Next.js 14/15 (App Router)
+- **Framework**: Next.js 16 (App Router)
 - **Ngôn ngữ**: TypeScript
 - **Styling**: Tailwind CSS v4
 - **State Management**: Zustand (Cart), Context API (Auth)
@@ -50,28 +50,20 @@ Hệ thống tự xây dựng 5 API Endpoints (tại `src/app/api`):
 - Cấu hình **Husky Pre-commit hook**: Ép chạy `npm run lint` và `npm test` trước khi cho phép Git Commit.
 - **Github Actions CI**: Tự động chạy Pipeline kiểm tra code khi Push hoặc tạo Pull Request.
 
-## ⚙️ Setup chạy Local
+## ⚙️ Chạy dự án trên máy
 
-1. **Clone dự án**:
-   ```bash
-   git clone <url_repo_cua_ban>
-   cd BTL_PTGDUD
-   ```
+Cài Git và [Node.js](https://nodejs.org/) kèm npm. Nên dùng Node.js 24 để chạy cả ứng dụng và bộ công cụ kiểm thử.
 
-2. **Cài đặt thư viện**:
-   Yêu cầu NodeJS version 18 trở lên.
-   ```bash
-   npm install
-   ```
+```bash
+git clone https://github.com/Kaito1412Hung/ToyStore.git
+cd ToyStore
+npm ci
+npm run dev
+```
 
-3. **Thiết lập biến môi trường**:
-   Copy file `.env.example` thành `.env` (Nếu cần).
+Mở [http://localhost:3000](http://localhost:3000) hoặc địa chỉ `Local` mà Next.js in ra nếu cổng 3000 đã được sử dụng. Bạn có thể chạy thử với dữ liệu mẫu mà không cần tạo tệp `.env`.
 
-4. **Khởi chạy Development Server**:
-   ```bash
-   npm run dev
-   ```
-   Sau đó mở trình duyệt truy cập: [http://localhost:3000](http://localhost:3000)
+Để chạy bộ kiểm thử trong khi ứng dụng đang mở, dùng một cửa sổ terminal khác tại thư mục `ToyStore` và chạy `npm test`.
 
 ## 📜 Các Scripts NPM
 
